@@ -9,3 +9,15 @@ You could use the following macros in the bidder's config.
 |**{APP_ID}**|Application id|html_content|
 |**{SITE_ID}**|Site id|html_content|
 |**{SSP}**|SSP in case of ad exchange (traffic resellers from different SSPs like Bidswitch or SmartRTB)|html_content|
+|**{IP}**|IP|vast_url|
+|**{UA}**|User Agent|vast_url|
+|**{APP_NAME}**|Application name|vast_url|
+|**{APP_BUNDLE}**|Application bundle|vast_url|
+|**{APP_STOREURL}**|Application store url|vast_url|
+|**{APP_VERSION}**|Application version|vast_url|
+|**{IFA}**|Mobile Identifier for Advertising|vast_url|
+|**{LAT}**|Latitude|vast_url|
+|**{LONG}**|Longitude|vast_url|
+|**{VIDEO_W}**|Requested video width|vast_url|
+|**{VIDEO_H}**|Requested video height|vast_url|
+|**{DNT}**|Device "Do Not Track" flag|vast_url|
