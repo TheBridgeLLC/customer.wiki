@@ -21,3 +21,4 @@ You could use the following macros in the bidder's config.
 |**{VIDEO_W}**|Requested video width|vast_url|
 |**{VIDEO_H}**|Requested video height|vast_url|
 |**{DNT}**|Device "Do Not Track" flag|vast_url|
+|**{DOMAIN}**|Site's domain|html_content|
