@@ -11,6 +11,7 @@ You could use the following macros in the bidder's config.
 |**{SSP}**|SSP in case of ad exchange (traffic resellers from different SSPs like Bidswitch or SmartRTB)|html_content|
 |**{IP}**|IP|vast_url, html_content|
 |**{UA}**|User Agent|vast_url|
+|**{UA_ESC}**|User Agent Escaped string|html_content|
 |**{APP_NAME}**|Application name|vast_url|
 |**{APP_BUNDLE}**|Application bundle|vast_url|
 |**{APP_STOREURL}**|Application store url|vast_url|
