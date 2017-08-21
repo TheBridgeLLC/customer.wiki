@@ -10,10 +10,10 @@ You could use the following macros in the bidder's config.
 |**{SITE_ID}**|Site id|html_content||
 |**{SSP}**|SSP in case of ad exchange (traffic resellers from different SSPs like Bidswitch or SmartRTB)|html_content||
 |**{IP}**|IP|vast_url, html_content||
-|**{IP_HASH}**|SHA3-256 hash of the IP|html_content|'9b775b642431f1be7740679a29ab9b3c5e2c79d2b767009d6ce2b7c3a4b38382' value for the '73.139.39.18' ip|
+|**{IP_HASH}**|MD5 hash of the IP|html_content|'19ac6447295f79495d3f49b4e1e0c54d' value for the '66.120.1.1' ip|
 |**{UA}**|User Agent|vast_url|Mozilla/5.0 (Windows NT 6.1; WOW64; rv:47.0) Gecko/20100101 Firefox/47.0|
 |**{UA_ESC}**|User Agent Escaped string|html_content|Mozilla%2F5.0+%28Windows+NT+6.1%3B+WOW64%3B+rv%3A47.0%29+Gecko%2F20100101+Firefox%2F47.0|
-|**{UA_HASH}**|SHA3-256 hash of the User Agent|html_content|'aa12429d8e3324c9f8c3cda00ad7b463d9f4ab37ee43208393ff16efcc211c47' value for the 'Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/525.19 (KHTML, like Gecko) Chrome/' user agent|
+|**{UA_HASH}**|MD5 hash of the User Agent|html_content|'be739c6bf1571a85c9fef3f1ebdcd2df' value for the 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.99 Safari/537.36' user agent|
 |**{APP_NAME}**|Application name|vast_url||
 |**{APP_BUNDLE}**|Application bundle|vast_url||
 |**{APP_STOREURL}**|Application store url|vast_url||
