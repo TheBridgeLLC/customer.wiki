@@ -10,10 +10,10 @@ You could use the following macros in the bidder's config.
 |**{SITE_ID}**|Site id|html_content||
 |**{SSP}**|SSP in case of ad exchange (traffic resellers from different SSPs like Bidswitch or SmartRTB)|html_content||
 |**{IP}**|IP|vast_url, html_content||
-|**{IP_HASH}**|MD5 hash of the IP|html_content|'19ac6447295f79495d3f49b4e1e0c54d' value for the '66.120.1.1' ip|
+|**{IP_HASH}**|SHA3-256 hash of the IP|html_content|'ec5e67317f3a18878eafabc931809ec96cab68f628400f4ba798a36db0e672c6' value for the '66.66.66.66' ip|
 |**{UA}**|User Agent|vast_url|Mozilla/5.0 (Windows NT 6.1; WOW64; rv:47.0) Gecko/20100101 Firefox/47.0|
 |**{UA_ESC}**|User Agent Escaped string|html_content|Mozilla%2F5.0+%28Windows+NT+6.1%3B+WOW64%3B+rv%3A47.0%29+Gecko%2F20100101+Firefox%2F47.0|
-|**{UA_HASH}**|MD5 hash of the User Agent|html_content|'be739c6bf1571a85c9fef3f1ebdcd2df' value for the 'Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.99 Safari/537.36' user agent|
+|**{UA_HASH}**|SHA3-256 hash of the User Agent|html_content|'8f8ec4245ba5eed4a5a76523eff0e1ce5be2fbb67ed7439efc5dc83ed47f9f77' value for the 'Dalvik/2.1.0 (Linux; U; Android 5.0.2; SM-G360BT Build/LRX22G)' user agent|
 |**{APP_NAME}**|Application name|vast_url||
 |**{APP_BUNDLE}**|Application bundle|vast_url||
 |**{APP_STOREURL}**|Application store url|vast_url||
