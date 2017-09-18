@@ -25,3 +25,5 @@ You could use the following macros in the bidder's config.
 |**{VIDEO_H}**|Requested video height|vast_url||
 |**{DNT}**|Device "Do Not Track" flag|vast_url||
 |**{DOMAIN}**|Site's domain|html_content||
+|**{DEVICE_MODEL}**|Device's model from the device.model field|html_content||
+|**{DEVICE_CARRIER}**|Mobile carrier from the device.carrier field|html_content||
