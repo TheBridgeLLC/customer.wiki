@@ -14,13 +14,13 @@ You could use the following macros in the bidder's config.
 |**{UA}**|User Agent|vast_url|Mozilla/5.0 (Windows NT 6.1; WOW64; rv:47.0) Gecko/20100101 Firefox/47.0|
 |**{UA_ESC}**|User Agent Escaped string|html_content|Mozilla%2F5.0+%28Windows+NT+6.1%3B+WOW64%3B+rv%3A47.0%29+Gecko%2F20100101+Firefox%2F47.0|
 |**{UA_HASH}**|SHA3-256 hash of the User Agent|html_content|'8f8ec4245ba5eed4a5a76523eff0e1ce5be2fbb67ed7439efc5dc83ed47f9f77' value for the 'Dalvik/2.1.0 (Linux; U; Android 5.0.2; SM-G360BT Build/LRX22G)' user agent|
-|**{APP_NAME}**|Application name|vast_url||
-|**{APP_BUNDLE}**|Application bundle|vast_url||
-|**{APP_STOREURL}**|Application store url|vast_url||
+|**{APP_NAME}**|Application name|vast_url, html_content||
+|**{APP_BUNDLE}**|Application bundle|vast_url, html_content||
+|**{APP_STOREURL}**|Application store url|vast_url, html_content||
 |**{APP_VERSION}**|Application version|vast_url||
-|**{IFA}**|Mobile Identifier for Advertising|vast_url||
-|**{LAT}**|Latitude|vast_url||
-|**{LONG}**|Longitude|vast_url||
+|**{IFA}**|Mobile Identifier for Advertising|vast_url, html_content||
+|**{LAT}**|Latitude|vast_url, html_content||
+|**{LONG}**|Longitude|vast_url, html_content||
 |**{VIDEO_W}**|Requested video width|vast_url||
 |**{VIDEO_H}**|Requested video height|vast_url||
 |**{DNT}**|Device "Do Not Track" flag|vast_url||
