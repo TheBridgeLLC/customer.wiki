@@ -1,27 +1,24 @@
 |**Macro**|**Adkernel**|**Mars**|**SmartRTB**|**Smartyads**|**Vertoz**|**AOL**|**Bidswitch**|**Google**|**Xapads**|**Pixfuture**|**Bizzclick**|**Stroeer**|**Bidsxchange**|**Adthink**|
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-|**{RANDOM}**|
-|**{CLICK_URL}**|
-|**{CLICK_URL_ESC}**|
-|**{PUB_ID}**|
-|**{DOMAIN}**|
-|**{APP_ID}**|
-|**{SITE_ID}**|
-|**{SSP}**|
-|**{DEVICE_MODEL}**|
-|**{DEVICE_CARRIER}**|
-|**{IP}**|
-|**{IP_HASH}**|
-|**{UA}**|
-|**{UA_ESC}**|
-|**{UA_HASH}**|
-|**{APP_NAME}**|
-|**{APP_BUNDLE}**|
-|**{APP_STOREURL}**|
-|**{APP_VERSION}**|
-|**{IFA}**|
-|**{LAT}**|
-|**{LONG}**|
-|**{VIDEO_W}**|
-|**{VIDEO_H}**|
-|**{DNT}**|
+|**{PUB_ID}**|+	|+	|+	|+	|+	|+	|+	|+	|+|	?|	+|	+	|+|	+|
+|**{DOMAIN}**|+	|+	|+	|+	|+	|+	|+	|+	|+|	?|	+	|+	|+|	+|
+|**{APP_ID}**|?	|+	|+	|?	|?	|+	|?	|No	|?|	?	|?|	?	|?	|?|
+|**{SITE_ID}**|+	|+|	+|	+	|+	|+|	+	|+|	+|	?|	+|	+	|No|	+|
+|**{SSP}**|No	|No	|+	|+|	No	|No	|+|	No	|No	|?|	+	|No|	No|	+|
+|**{DEVICE_MODEL}**|TBD	|TBD	|TBD|	TBD|	TBD	|TBD	|?	|TBD|	?|	?	|?|	?	|?	|?|
+|**{DEVICE_CARRIER}**|+	|+	|+|	+	|+	|+|	?	|+|	+|	?	|+|	No	|+	|+|
+|**{IP}**|+|	+|	+|	+|	+|	+|	+	|+|	+	|?	|+|	+	|+|	+|
+|**{IP_HASH}**|+|	+|	+|	+	|+	|+|	+|	+|	+	|?|	+|	+|	+	|+|
+|**{UA}**|+	|+	|+	|+|	+|	+|	+|	+|	+	|?|	+|	+	|+|	+|
+|**{UA_ESC}**|+	|+	|+	|+	|+	|+	|+|	+|	+	|?	|+|	+|	+|	+|
+|**{UA_HASH}**|+|	+|	+|	+|	+|	+	|+	|+	|+|	?|	+	|+|	+|	+|
+|**{APP_NAME}**|?	|+	|TBD|	?|	?	|TBD|	?	|TBD|	?|	?	|?	|?	|?	|?|
+|**{APP_BUNDLE}**|?	|+	|+|	?	|?|	+	|?	|+|	?|	?|	?	|?|	?|	?|
+|**{APP_STOREURL}**|?|	+	|TBD	|?|	?|	TBD	|?	|TBD	|?	|?	|?	|?	|?	|?|
+|**{APP_VERSION}**|?	|+	|TBD|	?|	?|	TBD|	?	|TBD|	?	|?|	?|	?|	?|	?|
+|**{IFA}**|TBD	|TBD	|TBD	|TBD	|TBD	|TBD	|?	|TBD|	?	|?|	?|	?	|?|	?|
+|**{LAT}**|TBD|	TBD	|TBD|	TBD|	TBD	|TBD	|?	|TBD|	?	|?|	?|	?	|?|	?|
+|**{LONG}**|TBD	|TBD|	TBD|	TBD	|TBD	|TBD	|?	|TBD	|?	|?	|?	|?	|?|	?|
+|**{VIDEO_W}**|?|	?|	TBD	|?	|?	|TBD|	?	|TBD	|?|	?	|?|	?	|?	|?|
+|**{VIDEO_H}**|?|	?	|TBD	|?	|?	|TBD|	?|	TBD	|?|	?	|?|	?|	?|	?|
+|**{DNT}**|TBD	|TBD	|TBD	|TBD	|TBD	|TBD|	?	|TBD|	?	|?|	?	|?|	?|	?|
