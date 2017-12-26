@@ -22,3 +22,8 @@
 |**{VIDEO_W}**|?|	?|	TBD	|?	|?	|TBD|	?	|TBD	|?|	?	|?|	?	|?	|?|
 |**{VIDEO_H}**|?|	?	|TBD	|?	|?	|TBD|	?|	TBD	|?|	?	|?|	?|	?|	?|
 |**{DNT}**|TBD	|TBD	|TBD	|TBD	|TBD	|TBD|	?	|TBD|	?	|?|	?	|?|	?|	?|
+
+**+** - the network passes the needed information in the bid request, so the macro will be replaced to the actual value;  
+**?** - it's not clear if the network passes the needed information in the bid request or not;  
+**No** - the network does not pass the needed information in the bid request, so the macro will be replaced by the empty string;  
+**TBD** - information will be updated to either "+" or "No" states.
