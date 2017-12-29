@@ -17,11 +17,11 @@
 |**{APP_STOREURL}**|?|	+	|TBD	|?|	?|	TBD	|?	|TBD	|?	|?	|?	|?	|?	|?|
 |**{APP_VERSION}**|?	|+	|TBD|	?|	?|	TBD|	?	|TBD|	?	|?|	?|	?|	?|	?|
 |**{IFA}**|TBD	|TBD	|TBD	|TBD	|TBD	|TBD	|?	|TBD|	?	|?|	?|	?	|?|	?|
-|**{LAT}**|TBD|	TBD	|TBD|	TBD|	TBD	|TBD	|?	|TBD|	?	|?|	?|	?	|?|	?|
-|**{LONG}**|TBD	|TBD|	TBD|	TBD	|TBD	|TBD	|?	|TBD	|?	|?	|?	|?	|?|	?|
+|**{LAT}**|TBD|	TBD	|TBD|	+|	TBD	|TBD	|?	|TBD|	?	|?|	?|	?	|?|	?|
+|**{LONG}**|TBD	|TBD|	TBD|	+	|TBD	|TBD	|?	|TBD	|?	|?	|?	|?	|?|	?|
 |**{VIDEO_W}**|?|	?|	TBD	|?	|?	|TBD|	?	|TBD	|?|	?	|?|	?	|?	|?|
 |**{VIDEO_H}**|?|	?	|TBD	|?	|?	|TBD|	?|	TBD	|?|	?	|?|	?|	?|	?|
-|**{DNT}**|TBD	|TBD	|TBD	|TBD	|TBD	|TBD|	?	|TBD|	?	|?|	?	|?|	?|	?|
+|**{DNT}**|TBD	|TBD	|TBD	|+	|TBD	|TBD|	?	|TBD|	?	|?|	?	|?|	?|	?|
 
 **+** - the network passes the needed information in the bid request, so the macro will be replaced to the actual value;  
 **?** - it's not clear if the network passes the needed information in the bid request or not;  
