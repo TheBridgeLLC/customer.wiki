@@ -5,7 +5,7 @@
 |**{APP_ID}**|?	|+	|+	|?	|?	|+	|?	|No	|?|	?	|?|	?	|?	|?|
 |**{SITE_ID}**|+	|+|	+|	+	|+	|+|	+	|+|	+|	?|	+|	+	|No|	+|
 |**{SSP}**|No	|No	|+	|+|	No	|No	|+|	No	|No	|?|	+	|No|	No|	+|
-|**{DEVICE_MODEL}**|TBD	|TBD	|TBD|	TBD|	TBD	|TBD	|?	|TBD|	?|	?	|?|	?	|?	|?|
+|**{DEVICE_MODEL}**|TBD	|TBD	|TBD|	?|	TBD	|TBD	|?	|TBD|	?|	?	|?|	?	|?	|?|
 |**{DEVICE_CARRIER}**|+	|+	|+|	+	|+	|+|	?	|+|	+|	?	|+|	No	|+	|+|
 |**{IP}**|+|	+|	+|	+|	+|	+|	+	|+|	+	|?	|+|	+	|+|	+|
 |**{IP_HASH}**|+|	+|	+|	+	|+	|+|	+|	+|	+	|?|	+|	+|	+	|+|
@@ -16,7 +16,7 @@
 |**{APP_BUNDLE}**|?	|+	|+|	?	|?|	+	|?	|+|	?|	?|	?	|?|	?|	?|
 |**{APP_STOREURL}**|?|	+	|TBD	|?|	?|	TBD	|?	|TBD	|?	|?	|?	|?	|?	|?|
 |**{APP_VERSION}**|?	|+	|TBD|	?|	?|	TBD|	?	|TBD|	?	|?|	?|	?|	?|	?|
-|**{IFA}**|TBD	|TBD	|TBD	|TBD	|TBD	|TBD	|?	|TBD|	?	|?|	?|	?	|?|	?|
+|**{IFA}**|TBD	|TBD	|TBD	|?	|TBD	|TBD	|?	|TBD|	?	|?|	?|	?	|?|	?|
 |**{LAT}**|TBD|	TBD	|TBD|	+|	TBD	|TBD	|?	|TBD|	?	|?|	?|	?	|?|	?|
 |**{LONG}**|TBD	|TBD|	TBD|	+	|TBD	|TBD	|?	|TBD	|?	|?	|?	|?	|?|	?|
 |**{VIDEO_W}**|?|	?|	TBD	|?	|?	|TBD|	?	|TBD	|?|	?	|?|	?	|?	|?|
