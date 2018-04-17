@@ -1,6 +1,6 @@
 You could use the following macros in the bidder's config.
 
-|**Macro**|**Meaning**|**Config fields where the macro is resolved**|**Example**|
+|**Macro**|**Meaning**|**Config fields the macro is resolved in**|**Example**|
 |--------------|------------------------|---------------------------|-----------|
 |**{RANDOM}**|Random string|impression_tracking_url||
 |**{CLICK_URL}**|Click handler|html_content||
