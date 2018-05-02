@@ -2,7 +2,7 @@ You could use the following macros in the bidder's config.
 
 |**Macro**|**Meaning**|**Config fields the macro is resolved in**|**Example**|
 |--------------|------------------------|---------------------------|-----------|
-|**{RANDOM}**|Bid request id|impression_tracking_url, html_content||
+|**{RANDOM}**|Bid request id. String.|impression_tracking_url, html_content||
 |**{CLICK_URL}**|Click handler|html_content||
 |**{CLICK_URL_ESC}**|Escaped click handler|html_content||
 |**{PUB_ID}**|Replaced with the '{SSP}_{PUBLISHER_ID}' string|html_content, click_url, vast_url|Pubmatic_123|
