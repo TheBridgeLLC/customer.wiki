@@ -21,3 +21,4 @@ You could use the following macros in the bidder's config.
 |**{DOMAIN}**|Site's domain|html_content||
 |**{DEVICE_MODEL}**|Device's model from the device.model field|html_content||
 |**{DEVICE_CARRIER}**|Mobile carrier from the device.carrier field|html_content||
+|**{NETWORK}**|Network name|creative.url, html_content||
