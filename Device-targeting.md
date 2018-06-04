@@ -1,4 +1,4 @@
-Please check the CSV formatted list of the available values for the device_family targeting:
+Please check the CSV formatted list of the available values for the **device_family** targeting:
 
     "device_family","comment"
     "$1","181 devices are determined under this pattern"
