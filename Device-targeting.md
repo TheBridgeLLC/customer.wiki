@@ -1,5 +1,3 @@
-# Device targeting
-
 Please check the CSV formatted list of the available values for the device_family targeting:
 
     "device_family","comment"
