@@ -1,4 +1,4 @@
-Please check the CSV formatted list of the available values for the browser_family and browser_major targetings:
+Please check the CSV formatted list of the available values for the **browser_family** and **browser_major** targetings:
 
     "browser_family","browser_major","comment"
     ,"0","Maxthon|MyIE2|Uzbl|Shiira"
