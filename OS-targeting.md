@@ -1,4 +1,4 @@
-Please check the CSV formatted list of the available values for the os_family and os_major targetings:
+Please check the CSV formatted list of the available values for the **os_family** and **os_major** targetings:
 
     "os_family","os_major","comment"
     "Android",,"UCWEB, JUC, Kindle Android"
