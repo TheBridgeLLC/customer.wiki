@@ -1,4 +1,8 @@
-Please check the CSV formatted list of the available values for the **device_family** targeting:
+Please check the CSV formatted list of the available values for the **device_family** targeting.
+
+Use the exact values instead of the **$X** patterns for the exact match of the device.
+
+For more information about available devices list please check this link: https://raw.githubusercontent.com/ua-parser/uap-core/master/regexes.yaml
 
     "device_family","comment"
     "$1","181 devices are determined under this pattern"
