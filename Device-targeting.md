@@ -18,7 +18,7 @@ For the examples of the exact devices please check here: https://github.com/tobi
     "Nokia$2$3",
     "$1$2 $3 $4","T-Mobile (Operator Branded Devices)"
     "$1$2$3$4","Spice"
-    "$2 $1","Sony"
+    "Sony $1",
     "3Q $1",
     "Acer $1",
     "Airpad $1",
