@@ -14,7 +14,8 @@ For the examples of the exact devices please check here: https://github.com/tobi
     "Samsung SGH$3","Samsung Symbian Devices"
     "$1$2 $3","Modecom, MyPhone"
     "$1$2,$3","iSTUFF (desktop applications show device info)"
-    "$1$2$3","Intex smartphones, Nokia, Tagi, Zopo"
+    "$1$2$3","Intex smartphones, Tagi, Zopo"
+    "Nokia$2$3",
     "$1$2 $3 $4","T-Mobile (Operator Branded Devices)"
     "$1$2$3$4","Spice"
     "$2 $1","Sony"
