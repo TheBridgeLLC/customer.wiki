@@ -11,7 +11,7 @@ For the examples of the exact devices please check here: https://github.com/tobi
     "$1 $2","63 devices are determined under this pattern"
     "$1$2","33 devices are determined under this pattern"
     "$1 $2 $3","Cloudfone, Intex tablets, T-Mobile (Operator Branded Devices)"
-    "$1 $2$3","Samsung Symbian Devices"
+    "Samsung SGH$3","Samsung Symbian Devices"
     "$1$2 $3","Modecom, MyPhone"
     "$1$2,$3","iSTUFF (desktop applications show device info)"
     "$1$2$3","Intex smartphones, Nokia, Tagi, Zopo"
