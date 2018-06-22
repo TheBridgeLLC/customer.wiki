@@ -14,4 +14,11 @@ Here you can check all the supported creative types for each supported network.
 | **Pixfuture** |+| | | | | |
 | **Bizzclick** |+| | | | | |
 | **Stroeer**   |+| | | | | |
+| **Bidsxchange**   |+| | | | | |
+| **Adkernel**   |+| | | | | |
+| **Mars**   |+| | | | | |
+| **Adthink**   |+| | | | | |
+| **Vertoz**   |+| | | | | |
+| **Aol**   |+| | | | | |
+| **Between**   |+| | | | | |
 | **Clickty**   | | | | | |+|
