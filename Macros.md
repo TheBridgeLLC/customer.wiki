@@ -22,3 +22,4 @@ You could use the following macros in the bidder's config.
 |**{DEVICE_MODEL}**|Device's model from the device.model field|html_content, creative.url||
 |**{DEVICE_CARRIER}**|Mobile carrier from the device.carrier field|html_content, creative.url||
 |**{NETWORK}**|Network name|creative.url, html_content||
+|**{BIDFLOOR}**|Bid floor price in CPM|creative.url, html_content||
