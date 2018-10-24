@@ -3,7 +3,7 @@ Here you can check all the supported creative types for each supported network.
 | **Creative type** | **3rd_party_banner** | **3rd_party_video** | **native** | **interstitial** | **video** | **popunder**|
 | -------- | -------- |  -------- |  -------- |  -------- |  -------- | ------ |
 | **Bidswitch** |+|+| |+|+| |
-| **Google**    |+|+| |+|+| |
+| **Google**    |+|+|+|+|+| |
 | **Mirs**      | | |+| | | |
 | **Advmaker**  |+| | |+| | |
 | **Smartrtb**  |+|+| |+|+| |
