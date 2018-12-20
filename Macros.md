@@ -2,7 +2,8 @@ You could use the following macros in the bidder's config.
 
 |**Macro**|**Meaning**|**Config fields the macro is resolved in**|**Example**|
 |--------------|------------------------|---------------------------|-----------|
-|**{RANDOM}**|Bid request id. String.|impression_tracking_url, html_content||
+|**{BID_ID}**|Bid response id. String. This is used for track conversions and link them with the other events: impressions and clicks.|html_content|18f1c0e3-2e34-baf9-2160-41779ce33731|
+|**{RANDOM}**|Bid request id. String.|impression_tracking_url, html_content|c6987c2b-edb4-4b7b-b8cf-157af1d485e3|
 |**{CLICK_URL}**|Click handler|html_content||
 |**{CLICK_URL_ESC}**|Escaped click handler|html_content||
 |**{PUB_ID}**|Replaced with the '{SSP}_{PUBLISHER_ID}' string|html_content, click_url, vast_url, creative.url|Pubmatic_123|
